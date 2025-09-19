@@ -1,0 +1,4 @@
+
+
+
+streamlit run "C:\Users\aish9\OneDrive\Desktop\vigyaannnn\firstttmedicalmarvel"
